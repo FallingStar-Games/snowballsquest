@@ -1,11 +1,11 @@
-NAME,HP,MAX HP,SP,MAX SP,MOR,FUL,METB,AQUI,ATK,SPATK,DEF,SPDEF,TEMP,SPEED,CHA,MOOD STATE,PHYS STATE,MENT STATE,ACCESSR,OUTFIT,IDENT,BOOST,DETRI
-Coda,40,40,20,20,30,20,30,50,10,40,30,20,20,10,30,OK,OK,OK,0,1_adventerers_garb,Diamondback,,ADHD DEPRESSION
-Pythen,40,40,30,30,30,40,30,20,20,30,10,50,20,40,35,OK,OK,OK,0,2_modern_casual,Oddball,,ADHD
-Frie,20,20,30,30,30,30,20,20,30,40,40,40,10,30,30,OK,OK,OK,0,3_draconic_birthdaysuit,dragongirl,,
-Kale,30,30,20,20,40,30,40,30,50,10,30,20,30,30,20,OK,OK,OK,0,4_workers_gear,the fighter,,
-Vern,10,10,10,10,10,,,,,,,,,,,,,,,,,,
-Topaz,,,,,,,,,,,,,,,,,,,,,,,
-Cursor,,,,,,,,,,,,,,,,,,,,,,,
-Pane,40,40,40,40,10,50,50,30,40,40,10,20,40,20,40,OK,OK,OK,0,5_warlocks_robe,Fairy Godfather,STAND HEAL,DEPRESSION GUILT
-Crystal,30,30,50,50,20,30,30,30,20,40,10,30,30,40,10,OK,OK,OK,0,6_bloodstained_tunic,Heisenburg,,
-NOTE,EDIT,AT,YOUR,OWN,RISK,,YOU,MIGHT,CATCH,ON,FIRE,OR,SMTH,,IM,NOT,YOUR,PARENT,,,,,
+NAME,HP,MAX HP,SP,MAX SP,MOR,FUL,METB,AQUI,ATK,SPATK,DEF,SPDEF,TEMP,SPEED,SOCIAL,CHARM,MOOD STATE,PHYS STATE,MENT STATE,ACCESSR,OUTFIT,IDENT,BOOST,DETRI
+Coda,40,40,20,20,30,20,30,50,10,40,30,20,20,10,20,30,OK,OK,OK,0,1_adventerers_garb,Diamondback,,ADHD DEPRESSION
+Pythen,40,40,30,30,30,40,30,20,20,30,10,50,20,40,40,35,OK,OK,OK,0,2_modern_casual,Oddball,,ADHD
+Frie,20,20,30,30,30,30,20,20,30,40,40,40,10,30,30,35,OK,OK,OK,0,3_draconic_birthdaysuit,dragongirl,,
+Kale,30,30,20,20,40,30,40,30,50,10,30,20,30,30,35,20,OK,OK,OK,0,4_workers_gear,the fighter,,
+Pane,40,40,40,40,10,50,50,30,40,40,10,20,40,20,20,40,OK,OK,OK,0,5_warlocks_robe,Fairy Godfather,STAND HEAL,DEPRESSION GUILT
+Crystal,30,30,50,50,20,30,30,30,20,40,10,30,30,40,10,30,OK,OK,OK,0,6_bloodstained_tunic,Heisenburg,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+Cursor,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,
+NOTE,EDIT,AT,YOUR,OWN,RISK,,YOU,MIGHT,CATCH,ON,FIRE,OR,SMTH,,IM,NOT,YOUR,PARENT,,,,,,
